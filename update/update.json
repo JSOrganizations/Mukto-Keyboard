@@ -1,35 +1,31 @@
 {
-  "latest_version_code": 45,
-  "latest_version_name": "5.4",
-  "play_store_url": "https://play.google.com/store/apps/details?id=com.mukto.keyboard",
-  "whats_new": {
-    "bn": [
-      "ক্লাউড ভয়েস রেকর্ডার: অত্যন্ত নির্ভুল স্পিচ-টু-টেক্সট ইঞ্জিন, লাইভ অডিও স্পেকট্রাম অ্যানিমেশন এবং টার্গেট বাংলা স্ক্রিপ্ট লক।",
-      "টুলবারের শেষ স্লট কাস্টমাইজেশন: টুলবারের সর্বডানের স্থায়ী মাইক স্লটেও ড্র্যাগ অ্যান্ড ড্রপ করে যেকোনো টুল বসানোর সুবিধা।",
-      "এআই প্রম্পট টুলবার শর্টকাট: যেকোনো এআই কাস্টম প্রম্পট সরাসরি কিবোর্ড টুলবারে স্বতন্ত্র অ্যাকশন বাটন হিসেবে যোগ করার সুযোগ।",
-      "৬০+ মেটেরিয়াল ভেক্টর আইকন: কাস্টম এআই প্রম্পটের জন্য ক্যাটাগরি ও সার্চ সুবিধা সহ বিশাল ভেক্টর আইকন লাইব্রেরি।",
-      "ফুল-স্ক্রিন এআই এডিটর: ড্র্যাগ অ্যান্ড ড্রপ রি-অর্ডারিং সহ কাস্টম প্রম্পট তৈরির আধুনিক পূর্ণাঙ্গ পেজ।",
-      "এআই থিম এক্সট্র্যাক্টর: ব্যাকগ্রাউন্ড ফটো থেকে স্বয়ংক্রিয়ভাবে কি-ক্যাপের ম্যাচিং বর্ডার কালার ও অপটিমাল থিকনেস নির্বাচন।",
-      "কীয়ের ফাঁকা ও প্রস্থ কাস্টমাইজেশন: লাইভ প্রিভিউ সহ কীয়ের প্রস্থ (Width) এবং কীয়ের মধ্যবর্তী ফাঁকা (Gap) নিয়ন্ত্রণ।",
-      "এন্টার কী লং-প্রেস সেটিং: এন্টার কীতে চেপে ধরলে ইমোজি বা এআই অ্যাকশন প্যানেল খোলার কাস্টমাইজেশন অপশন।",
-      "লাইভ বাংলা রূপান্তর টগল: ইংরেজি থেকে সরাসরি বাংলায় লাইভ কনভার্সন চালু বা বন্ধ রাখার সেটিংস টগল।",
-      "শেখা শব্দ রিলিস্টিং: মুছে ফেলা শেখা শব্দ পুনরায় শেখার সুযোগ এবং টেক্সট শর্টকাট ব্লকিং প্রতিরোধ।",
-      "বাংলা ডিরেক্ট লেআউট উন্নতি: শব্দ-শুরুর র-য-ফলা রুলস এবং ZWNJ ও ZWJ সাব-কী সংযোজন।",
-      "ক্লিপবোর্ড ও থিম ফিক্স: পিচ ব্ল্যাক থিমে এক্সপায়ারি অপশন ভিজিবিলিটি ও লিভিং থিমের এজ কনটেইনমেন্ট সমাধান।"
-    ],
-    "en": [
-      "Cloud Voice Recorder: High-accuracy speech-to-text recognition, live audio spectrum animation, and target Bengali script lock.",
-      "Customizable Mic Slot: Drag and drop any preferred tool into the permanent rightmost toolbar slot.",
-      "AI Prompt Toolbar Shortcuts: Add any custom AI prompt directly into the keyboard toolbar as an instant action tool.",
-      "60+ Material Vector Icons: Extensive vector icon library with search and categories for custom AI prompts.",
-      "Full-Screen AI Editor: Dedicated full-screen page for creating and drag-and-drop reordering custom AI quick actions.",
-      "AI Theme Extractor: Automatically detects photos to extract matching keycap outline colors and optimal border thickness.",
-      "Key Gap & Width Customization: Adjust keycap width and horizontal gaps with a live preview without changing keyboard height.",
-      "Enter Key Long-Press Action: Choose between launching Emoji Tab, AI Actions Tab, or turning off Enter long-press.",
-      "Live Transliteration Toggle: Dedicated setting to toggle live runtime English-to-Bengali conversion on or off.",
-      "Unblocked Learned Words: Previously deleted learned words can be re-learned and will never conflict with Text Shortcuts.",
-      "Bengali Direct Improvements: Added word-start ra-ya-phala rules and ZWNJ / ZWJ invisible joiner sub-keys.",
-      "Clipboard & Theme Fixes: Resolved expiry option visibility on pitch black themes and improved living theme border containment."
-    ]
-  }
+    "latest_version_code": 48,
+    "latest_version_name": "5.5.2",
+    "play_store_url": "https://play.google.com/store/apps/details?id=com.mukto.keyboard",
+    "whats_new": {
+        "bn": [
+            "নতুন সুপারফাস্ট ইঞ্জিন: কিবোর্ড ওপেন হওয়া ও টাইপিং হবে আরও দ্রুত, সম্পূর্ণ ল্যাগ-মুক্ত এবং র‍্যামের ব্যবহার অনেক কম।",
+            "বাগ ফিক্স ও স্ট্যাবিলিটি: বিভিন্ন পরিচিত বাগ ফিক্স এবং সামগ্রিক পারফরম্যান্স আরও মসৃণ ও স্থিতিশীল করা হয়েছে।",
+            "উর্দু কিবোর্ড ও ভয়েস: সম্পূর্ণ উর্দু ভাষা সাপোর্ট—লেআউট, হরকত, সমৃদ্ধ শব্দভাণ্ডার এবং ভয়েস টাইপিং সুবিধা।",
+            "এআই সেটিংস সার্চ এজেন্ট: সাধারণ ভাষায় কথা বলে কিবোর্ডের যেকোনো থিম বা সেটিংস স্বয়ংক্রিয়ভাবে পরিবর্তন ও খুঁজে নেওয়ার সুবিধা।",
+            "কাস্টম কিবোর্ড লেআউট: নিজের পছন্দমতো কিবোর্ড লেআউট তৈরি ও ব্যবহার করার পূর্ণ স্বাধীনতা।",
+            "ডেস্ক বাডি ও কিটি ডেস্ক রিম: কিবোর্ড টুলবারে কিউট অ্যানিমেটেড বাডি এবং রিয়েল-টাইম ডিজিটাল ঘড়ি।",
+            "উন্নত বাংলিশ টাইপিং: ইংরেজি হরফে লিখলে বাংলায় রূপান্তর আরও বেশি নিখুঁত এবং শব্দ এডিট করার পরও স্বয়ংক্রিয় সাজেশন।",
+            "ব্যাকগ্রাউন্ড ব্লার স্লাইডার: কিবোর্ডের পেছনে সুন্দর গ্লাস ব্লার ইফেক্ট এবং কীয়ের স্বচ্ছতা কাস্টমাইজেশন।",
+            "লেআউট রি-অর্ডারিং পেজ: সহজে টেনে এনে পছন্দের কিবোর্ড লেআউটের ক্রম সাজানোর অপশন।",
+            "টুলবার লেয়ার্ড আইকন ও বোল্ড ইটালিক ফন্ট: টুলবারে দৃষ্টিনন্দন নতুন আইকন এবং ফ্যান্সি ফন্টে Bold Italic স্টাইল।"
+        ],
+        "en": [
+            "Superfast Core Engine: Instant keyboard opening, zero typing lag, and significantly lower RAM usage.",
+            "Bug Fixes & Stability: Resolved known bugs and improved overall typing stability and smoothness.",
+            "Urdu Keyboard & Voice: Added full Urdu language support with native layout, Harakat marks, lexicon, and voice typing.",
+            "AI Settings Search Agent: Natural-language in-app AI assistant to search and change settings or themes on the fly.",
+            "Custom Keyboard Layouts: Full freedom to create, import, and type on your own custom keyboard layouts.",
+            "Desk Buddy Animated Companion: Fun interactive companion along the keyboard toolbar featuring a real-time digital clock.",
+            "Smart Transliteration: Smarter English-to-Bangla conversion with auto-resuming suggestions after edits.",
+            "Background Blur Slider: Real-time glass blur opacity controls behind the keyboard with key transparency sliders.",
+            "Layout Reorder Page: Smooth drag-and-drop screen to easily reorder your keyboard layout cycling.",
+            "Toolbar Layered Icons & Bold Italic Font: Sleek layered icons on the toolbar, plus a new Bold Italic fancy font style."
+        ]
+    }
 }
