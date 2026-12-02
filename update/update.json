@@ -1,31 +1,29 @@
 {
-    "latest_version_code": 48,
-    "latest_version_name": "5.5.2",
+    "latest_version_code": 49,
+    "latest_version_name": "5.5.3",
     "play_store_url": "https://play.google.com/store/apps/details?id=com.mukto.keyboard",
     "whats_new": {
         "bn": [
-            "নতুন সুপারফাস্ট ইঞ্জিন: কিবোর্ড ওপেন হওয়া ও টাইপিং হবে আরও দ্রুত, সম্পূর্ণ ল্যাগ-মুক্ত এবং র‍্যামের ব্যবহার অনেক কম।",
-            "বাগ ফিক্স ও স্ট্যাবিলিটি: বিভিন্ন পরিচিত বাগ ফিক্স এবং সামগ্রিক পারফরম্যান্স আরও মসৃণ ও স্থিতিশীল করা হয়েছে।",
-            "উর্দু কিবোর্ড ও ভয়েস: সম্পূর্ণ উর্দু ভাষা সাপোর্ট—লেআউট, হরকত, সমৃদ্ধ শব্দভাণ্ডার এবং ভয়েস টাইপিং সুবিধা।",
-            "এআই সেটিংস সার্চ এজেন্ট: সাধারণ ভাষায় কথা বলে কিবোর্ডের যেকোনো থিম বা সেটিংস স্বয়ংক্রিয়ভাবে পরিবর্তন ও খুঁজে নেওয়ার সুবিধা।",
-            "কাস্টম কিবোর্ড লেআউট: নিজের পছন্দমতো কিবোর্ড লেআউট তৈরি ও ব্যবহার করার পূর্ণ স্বাধীনতা।",
-            "ডেস্ক বাডি ও কিটি ডেস্ক রিম: কিবোর্ড টুলবারে কিউট অ্যানিমেটেড বাডি এবং রিয়েল-টাইম ডিজিটাল ঘড়ি।",
-            "উন্নত বাংলিশ টাইপিং: ইংরেজি হরফে লিখলে বাংলায় রূপান্তর আরও বেশি নিখুঁত এবং শব্দ এডিট করার পরও স্বয়ংক্রিয় সাজেশন।",
-            "ব্যাকগ্রাউন্ড ব্লার স্লাইডার: কিবোর্ডের পেছনে সুন্দর গ্লাস ব্লার ইফেক্ট এবং কীয়ের স্বচ্ছতা কাস্টমাইজেশন।",
-            "লেআউট রি-অর্ডারিং পেজ: সহজে টেনে এনে পছন্দের কিবোর্ড লেআউটের ক্রম সাজানোর অপশন।",
-            "টুলবার লেয়ার্ড আইকন ও বোল্ড ইটালিক ফন্ট: টুলবারে দৃষ্টিনন্দন নতুন আইকন এবং ফ্যান্সি ফন্টে Bold Italic স্টাইল।"
+            "কী প্রেস বাউন্স অ্যানিমেশন: থিম সেটিংসে নতুন বাউন্স টগল—টাইপ করার সময় কী-ক্যাপ ও ক্লিপবোর্ড কার্ডে স্মুথ বাউন্স ফিডব্যাক।",
+            "স্মার্ট ক্লিপ এক্সট্র্যাক্টর: কপি করা বড় টেক্সটের ভেতর থেকে লিংক, ফোন নম্বর, ইমেইল ও সংখ্যা স্বয়ংক্রিয়ভাবে আলাদা করে পিল-আইকনসহ সাজেশনে দেখানো।",
+            "মুভেবল মোর বাটন ও রিসেট সুরক্ষা: টুলবারের More বাটন ড্র্যাগ করে পছন্দমতো জায়গায় সরানোর সুবিধা এবং লেআউট রিসেটের আগে কনফার্মেশন পপআপ।",
+            "এক ট্যাপে সব লেখা ক্লিয়ার: ইনপুট বক্সের পুরো টেক্সট এক ক্লিকে মুছে ফেলার জন্য নতুন Delete All অ্যাকশন।",
+            "কাস্টম লেআউট আপগ্রেড: JSON থেকে সরাসরি কাস্টম লেআউট ইমপোর্ট, লং-প্রেস অ্যাকশন, সিম্বল-মোড কন্ডিশন এবং লেআউট সুইচার অ্যাকশন।",
+            "সাজেশন বার অ্যানিমেশন কন্ট্রোল: সাজেশনের অ্যানিমেশন চালু বা বন্ধ রাখা এবং অ্যানিমেশনের গতি (Speed) কাস্টমাইজ করার সেটিং।",
+            "অ্যান্টি-মিসটাচ সাব-কী সিলেকশন: লং-প্রেস পপআপে বিকল্প অক্ষর বাছাইয়ের সময় ভুল টাচ রোধে ম্যাগনেটিক হাইলাইট ও স্মার্ট বাউন্ডস।",
+            "উন্নত ডেস্ক বাডি টাচ: কিবোর্ডের ওপর ডেস্ক বাডিকে আরও সহজে ও নির্বিঘ্নে ড্র্যাগ করার সুবিধা।",
+            "সেটিংস ও লেআউট রিফাইনমেন্ট: অ্যাপ সেটিংস আরও গোছানো করা, উর্দু হরকত সাজানো, অটো-ক্যাপিটালাইজেশন উন্নতি ও বিভিন্ন বাগ ফিক্স।"
         ],
         "en": [
-            "Superfast Core Engine: Instant keyboard opening, zero typing lag, and significantly lower RAM usage.",
-            "Bug Fixes & Stability: Resolved known bugs and improved overall typing stability and smoothness.",
-            "Urdu Keyboard & Voice: Added full Urdu language support with native layout, Harakat marks, lexicon, and voice typing.",
-            "AI Settings Search Agent: Natural-language in-app AI assistant to search and change settings or themes on the fly.",
-            "Custom Keyboard Layouts: Full freedom to create, import, and type on your own custom keyboard layouts.",
-            "Desk Buddy Animated Companion: Fun interactive companion along the keyboard toolbar featuring a real-time digital clock.",
-            "Smart Transliteration: Smarter English-to-Bangla conversion with auto-resuming suggestions after edits.",
-            "Background Blur Slider: Real-time glass blur opacity controls behind the keyboard with key transparency sliders.",
-            "Layout Reorder Page: Smooth drag-and-drop screen to easily reorder your keyboard layout cycling.",
-            "Toolbar Layered Icons & Bold Italic Font: Sleek layered icons on the toolbar, plus a new Bold Italic fancy font style."
+            "Key Press Bounce Animation: New toggle in Theme settings adding elastic spring bounce feedback to keyboard keys and clipboard cards.",
+            "Smart Clip Extractor: Automatically extracts links, phone numbers, emails, and numbers from copied text with clean pill icons.",
+            "Movable More Button & Reset Guard: Drag and reposition the More Tools icon on the top toolbar, plus a confirmation prompt before resetting layouts.",
+            "Quick Clear Action: New one-tap Delete All action to clear the entire current input field.",
+            "Custom Layout Upgrades: Import custom keyboard layouts from JSON with custom long-press actions, symbol-mode rules, and layout switcher support.",
+            "Suggestion Bar Animations: Toggle suggestion animations and customize the animation speed in Typing settings.",
+            "Anti-Mistouch Sub-Key Popups: Magnetic highlight micro-offset and anti-mistouch hover logic for accurate alternative key selection.",
+            "Draggable Desk Buddy Overlay: Smoother touch handle and reliable dragging for the animated desk companion.",
+            "Settings & Typing Refinements: Cleaner merged app settings, reordered Urdu diacritics, generalized auto-capitalization, and stability fixes."
         ]
     }
 }
