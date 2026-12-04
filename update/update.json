@@ -1,31 +1,29 @@
 {
-    "latest_version_code": 50,
-    "latest_version_name": "5.5.4",
+    "latest_version_code": 49,
+    "latest_version_name": "5.5.3",
     "play_store_url": "https://play.google.com/store/apps/details?id=com.mukto.keyboard",
     "whats_new": {
         "bn": [
-            "কুইক ম্যাথ: যেকোনো গাণিতিক সমীকরণের পর == চাপলেই সাথে সাথে ফলাফল পাওয়ার স্মার্ট সুবিধা।",
-            "৫x৫ এক্সটেন্ডেড নামপ্যাড: অতিরিক্ত গাণিতিক চিহ্নসহ ঐচ্ছিক ৫x৫ নামপ্যাড এবং ০-এর পাশে সমান (=) কী রাখার সেটিং।",
-            "গ্র্যাডিয়েন্ট থিম ও ২০টি নতুন প্রিসেট: কালার ও ডট পপ থিমে পূর্ণাঙ্গ গ্র্যাডিয়েন্ট ব্যাকগ্রাউন্ড এবং ২০টি নতুন প্রিসেট।",
-            "ক্রস-ল্যাঙ্গুয়েজ ভয়েস মোড: ক্লাউড এআই ভয়েসে স্বয়ংক্রিয় অনুবাদ অথবা ফনেটিক স্ক্রিপ্টে আউটপুট নেওয়ার অপশন।",
-            "লিকুইড গ্লাস ইউআই ও অ্যানিমেটেড সুইচ: এআই চ্যাটে গ্লাস ব্যাকড্রপ, লেখার স্মুথ স্ট্রিমিং এবং সেটিংসে ট্যাপ-এফেক্টযুক্ত অ্যানিমেটেড সুইচ।",
-            "টুলবারে GIF ও Kaomoji শর্টকাট: সরাসরি এক্সপ্রেশন বাটন, স্ক্রলেবল এআই প্রম্পট বার এবং বাতিলযোগ্য কুইক এআই অ্যাকশন।",
-            "স্মার্ট ওভারলে সুরক্ষা: একসাথে একাধিক টপ ওভারলে জমে কিবোর্ড ঢেকে যাওয়া রোধ এবং সুন্দরভাবে অ্যাডজাস্টমেন্ট।",
-            "গোছানো সেটিংস ক্যাটাগরি: নতুন Glide & Gestures বিভাগ এবং টুলবার, ইমোজি ও রো একসাথে সাজানো।",
-            "ডাবল-ট্যাপ ক্যাপস লক ও হ্যাপটিক্স: ডাবল-ট্যাপ Caps Lock সেটিংস এবং শিফট লক/আনলকে ক্রিস্প ভাইব্রেশন।",
-            "টাইপিং ও ক্লিপবোর্ড ফিক্স: কাস্টম ল্যাটিন লেআউটে ফ্যান্সি ফন্ট, ইউনিফায়েড কেস সাইক্লিং, ইমোজি রো স্পেসিং ও Undo/Redo নতুন আইকনসহ বাগ ফিক্স।"
+            "কী প্রেস বাউন্স অ্যানিমেশন: থিম সেটিংসে নতুন বাউন্স টগল—টাইপ করার সময় কী-ক্যাপ ও ক্লিপবোর্ড কার্ডে স্মুথ বাউন্স ফিডব্যাক।",
+            "স্মার্ট ক্লিপ এক্সট্র্যাক্টর: কপি করা বড় টেক্সটের ভেতর থেকে লিংক, ফোন নম্বর, ইমেইল ও সংখ্যা স্বয়ংক্রিয়ভাবে আলাদা করে পিল-আইকনসহ সাজেশনে দেখানো।",
+            "মুভেবল মোর বাটন ও রিসেট সুরক্ষা: টুলবারের More বাটন ড্র্যাগ করে পছন্দমতো জায়গায় সরানোর সুবিধা এবং লেআউট রিসেটের আগে কনফার্মেশন পপআপ।",
+            "এক ট্যাপে সব লেখা ক্লিয়ার: ইনপুট বক্সের পুরো টেক্সট এক ক্লিকে মুছে ফেলার জন্য নতুন Delete All অ্যাকশন।",
+            "কাস্টম লেআউট আপগ্রেড: JSON থেকে সরাসরি কাস্টম লেআউট ইমপোর্ট, লং-প্রেস অ্যাকশন, সিম্বল-মোড কন্ডিশন এবং লেআউট সুইচার অ্যাকশন।",
+            "সাজেশন বার অ্যানিমেশন কন্ট্রোল: সাজেশনের অ্যানিমেশন চালু বা বন্ধ রাখা এবং অ্যানিমেশনের গতি (Speed) কাস্টমাইজ করার সেটিং।",
+            "অ্যান্টি-মিসটাচ সাব-কী সিলেকশন: লং-প্রেস পপআপে বিকল্প অক্ষর বাছাইয়ের সময় ভুল টাচ রোধে ম্যাগনেটিক হাইলাইট ও স্মার্ট বাউন্ডস।",
+            "উন্নত ডেস্ক বাডি টাচ: কিবোর্ডের ওপর ডেস্ক বাডিকে আরও সহজে ও নির্বিঘ্নে ড্র্যাগ করার সুবিধা।",
+            "সেটিংস ও লেআউট রিফাইনমেন্ট: অ্যাপ সেটিংস আরও গোছানো করা, উর্দু হরকত সাজানো, অটো-ক্যাপিটালাইজেশন উন্নতি ও বিভিন্ন বাগ ফিক্স।"
         ],
         "en": [
-            "Quick Math Evaluator: Type == after any math expression to calculate results instantly inside the keyboard.",
-            "5x5 Extended Numpad: Optional 5x5 numpad layout with extra math operators and a toggle to show the = key beside zero.",
-            "Gradient Themes & 20 New Presets: Full gradient background support for Color and Dot Pop themes with 20 new color and gradient presets.",
-            "Cross-Language Voice Output: Choose between Auto Translate or Phonetic Script output in Cloud AI voice typing.",
-            "Liquid Glass UI & Animated Switches: Frosted glass backdrop in AI Agent Chat, smooth streaming reply reveals, and animated tap-glass switches.",
-            "Toolbar GIF & Kaomoji Buttons: Dedicated expression shortcuts on the toolbar, scrollable AI prompt bar, and cancelable quick AI actions.",
-            "Adaptive Top Overlays: Prevents top overlays from stacking awkwardly and keeps keyboard spacing comfortable.",
-            "Reorganized Settings Categories: Dedicated Glide & Gestures category and expanded Toolbar, Emoji & Rows organization.",
-            "Double-Tap Caps Lock & Shift Haptics: New Double-tap Caps Lock option with crisp haptic feedback on Shift lock and unlock.",
-            "Typing, Font & Clipboard Fixes: Fancy fonts on custom Latin layouts, unified case cycling, tighter emoji row spacing, new Undo/Redo icons, and stability fixes."
+            "Key Press Bounce Animation: New toggle in Theme settings adding elastic spring bounce feedback to keyboard keys and clipboard cards.",
+            "Smart Clip Extractor: Automatically extracts links, phone numbers, emails, and numbers from copied text with clean pill icons.",
+            "Movable More Button & Reset Guard: Drag and reposition the More Tools icon on the top toolbar, plus a confirmation prompt before resetting layouts.",
+            "Quick Clear Action: New one-tap Delete All action to clear the entire current input field.",
+            "Custom Layout Upgrades: Import custom keyboard layouts from JSON with custom long-press actions, symbol-mode rules, and layout switcher support.",
+            "Suggestion Bar Animations: Toggle suggestion animations and customize the animation speed in Typing settings.",
+            "Anti-Mistouch Sub-Key Popups: Magnetic highlight micro-offset and anti-mistouch hover logic for accurate alternative key selection.",
+            "Draggable Desk Buddy Overlay: Smoother touch handle and reliable dragging for the animated desk companion.",
+            "Settings & Typing Refinements: Cleaner merged app settings, reordered Urdu diacritics, generalized auto-capitalization, and stability fixes."
         ]
     }
 }
