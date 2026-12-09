@@ -1,31 +1,37 @@
 {
-    "latest_version_code": 52,
-    "latest_version_name": "5.5.6",
+    "latest_version_code": 56,
+    "latest_version_name": "5.6",
     "play_store_url": "https://play.google.com/store/apps/details?id=com.mukto.keyboard",
     "whats_new": {
         "bn": [
-            "কুইক ম্যাথ: যেকোনো গাণিতিক সমীকরণের পর == চাপলেই সাথে সাথে ফলাফল পাওয়ার স্মার্ট সুবিধা।",
-            "৫x৫ এক্সটেন্ডেড নামপ্যাড: অতিরিক্ত গাণিতিক চিহ্নসহ ঐচ্ছিক ৫x৫ নামপ্যাড এবং ০-এর পাশে সমান (=) কী রাখার সেটিং।",
-            "গ্র্যাডিয়েন্ট থিম ও ২০টি নতুন প্রিসেট: কালার ও ডট পপ থিমে পূর্ণাঙ্গ গ্র্যাডিয়েন্ট ব্যাকগ্রাউন্ড এবং ২০টি নতুন প্রিসেট।",
-            "ক্রস-ল্যাঙ্গুয়েজ ভয়েস মোড: ক্লাউড এআই ভয়েসে স্বয়ংক্রিয় অনুবাদ অথবা ফনেটিক স্ক্রিপ্টে আউটপুট নেওয়ার অপশন।",
-            "লিকুইড গ্লাস ইউআই ও অ্যানিমেটেড সুইচ: এআই চ্যাটে গ্লাস ব্যাকড্রপ, লেখার স্মুথ স্ট্রিমিং এবং সেটিংসে ট্যাপ-এফেক্টযুক্ত অ্যানিমেটেড সুইচ।",
-            "টুলবারে GIF ও Kaomoji শর্টকাট: সরাসরি এক্সপ্রেশন বাটন, স্ক্রলেবল এআই প্রম্পট বার এবং বাতিলযোগ্য কুইক এআই অ্যাকশন।",
-            "স্মার্ট ওভারলে সুরক্ষা: একসাথে একাধিক টপ ওভারলে জমে কিবোর্ড ঢেকে যাওয়া রোধ এবং সুন্দরভাবে অ্যাডজাস্টমেন্ট।",
-            "গোছানো সেটিংস ক্যাটাগরি: নতুন Glide & Gestures বিভাগ এবং টুলবার, ইমোজি ও রো একসাথে সাজানো।",
-            "ডাবল-ট্যাপ ক্যাপস লক ও হ্যাপটিক্স: ডাবল-ট্যাপ Caps Lock সেটিংস এবং শিফট লক/আনলকে ক্রিস্প ভাইব্রেশন।",
-            "টাইপিং ও ক্লিপবোর্ড ফিক্স: কাস্টম ল্যাটিন লেআউটে ফ্যান্সি ফন্ট, ইউনিফায়েড কেস সাইক্লিং, ইমোজি রো স্পেসিং ও Undo/Redo নতুন আইকনসহ বাগ ফিক্স।"
+            "মুক্ত (ফনেটিক) লেআউট প্যাক (বিটা): শিফট বা ক্যাপিটাল অক্ষর ছাড়াই সম্পূর্ণ ছোট হাতের অক্ষরে বাংলা লেখার হালকা, ডাউনলোডযোগ্য ও অটো-আপডেটিং নতুন লেআউট।",
+            "কীম্যাপ হাব ও মুক্ত ম্যাপ: হোম পেজ থেকে অভ্র ও মুক্ত ফনেটিকের সব বর্ণ, কার ও যুক্তাক্ষরের নিয়ম সার্চ, ক্যাটাগরি ফিল্টার ও লাইভ প্র্যাকটিস করার পূর্ণাঙ্গ পেজ।",
+            "ফ্রস্টেড গ্লাস লাইভ ব্লার (Android 12+): কিবোর্ডের পেছনে রিয়েল-টাইম গ্লাস ব্লার, ব্যাকগ্রাউন্ড ও কীয়ের স্বচ্ছতা কন্ট্রোল, সিমলেস ন্যাভিগেশন বার এবং কী কর্নার রেডিয়াস (Auto / Fixed / 0–24 dp) স্লাইডার।",
+            "১৪টি নতুন ক্লাসিক থিম: ভিন্টেজ টাইপরাইটার (লিভার অ্যানিমেশন ও Light/Dark/Auto মোড), টাইপরাইটার ক্লাসিক, পিক্সেল রেট্রো, পিক্সেল পকেট, ফ্রস্ট স্নো (পাইন গাছ, স্নো ক্যাপ ও স্নোম্যান), ওয়ার্ম ক্লে ও মাচা, পুকি পিংক, ক্লাসিক চকলেট, RGB ওয়েভ (Dark/Light), রেট্রো ক্রিম RGB, সাইবার ম্যাট্রিক্স, স্পাইডার ওয়েব (দোল খাওয়া মাকড়সা ও কাস্টম আইকন) এবং হন্টেড ঘোস্ট।",
+            "৪টি নতুন কী-শেপ ও পিক্সেল ফন্ট: কিবোর্ডে Soft 3D, Pixel 3D, Typewriter ও Cyber Tab কী-ক্যাপ শেপ এবং নতুন মুক্ত পিক্সেল মিক্সড রেগুলার ও লাইট ফন্ট প্রিসেট।",
+            "তুষার গ্রাম ও স্পাইডার ওয়েব ইফেক্ট: টুলবারের উপরে কটেজ, বাতি ও স্নোম্যানসহ তুষার গ্রাম রিম ইফেক্ট এবং দ্রুত টাইপে মাকড়সার জাল বোনা ও সুতা ছোঁড়ার কী-প্রেস ইফেক্ট।",
+            "গ্লোবাল কী বাউন্স ও RGB ওয়েভ বিস্তার: অক্ষর, সংখ্যা, সিম্বল, টুলবার ও ইমোজি/কাওমুজি/জিআইএফ পিকারেও স্মুথ বাউন্স ফিডব্যাক এবং More মেনু ও বাউন্সিং কীতে RGB ফন্ট ওয়েভ সাপোর্ট।",
+            "সিস্টেম টেক্সট সিলেকশন মেনু (মুক্ত AI): যেকোনো অ্যাপে লেখা সিলেক্ট করেই Cut/Copy বার থেকে সরাসরি AI, অনুবাদ, পিন-সুরক্ষিত সিক্রেট চ্যাট ও ফন্ট স্টাইল ব্যবহার এবং সেটিংস থেকে চালু/বন্ধের টগল।",
+            "ক্লিপবোর্ড মেয়াদ, গ্রিড মেনু ও সিরিয়াল নম্বর: ৪৮ ঘণ্টা (২ দিন) ও ৭২ ঘণ্টা (৩ দিন) অটো-ডিলিট অপশন, স্ক্রলযোগ্য গ্রিড মেনু, স্ক্রিন বাউন্ড ফিক্স এবং পুরোনো থেকে ১, ২, ৩ সিরিয়াল নম্বর দেখানোর সেটিং।",
+            "নামপ্যাড (=) বিন্যাস ও স্মার্ট অটো-রিসেট: স্পেসবার পূর্ণ প্রস্থে রেখে ডান অপারেটর কলামে (=) কী এবং টেক্সট সেন্ড/ক্লিয়ারের পর ইমোজি, সিম্বল, কাওমুজি ও সাধারণ নামপ্যাড থেকে মূল কিবোর্ডে ফেরা।",
+            "স্মার্ট গ্লোব, এডিট হিন্ট ও স্পেসবার সুরক্ষা: এক ট্যাপেই আগের টাইপ করা লেআউটে ফেরার স্মার্ট গ্লোব টগল, Z/X/C/V কীতে Undo/Cut/Copy/Paste হিন্ট এবং এডিট করা শব্দে অনাকাঙ্ক্ষিত স্পেসবার সাজেশন বসে যাওয়া রোধ।",
+            "স্মার্ট পুশ নোটিফিকেশন কন্ট্রোল: অ্যাপ আপডেট, ফিচার টিপস এবং উৎসব ও বিশেষ থিমের নোটিফিকেশন আলাদাভাবে নিয়ন্ত্রণের সেটিংস।",
+            "সেশন সুরক্ষা, স্পেসিং ও অন্যান্য ফিক্স: থিম কুইক-অ্যাপ্লাই টগল, তাৎক্ষণিক ইমোজি ফন্ট আপডেট, ইনপুট ফিল্ড রিস্টার্টে টাইপিং সেশন ধরে রাখা, সাজেশনের পর সঠিক স্পেসিং, পিল টুলবার ও ভিন্টেজ থিম ফন্ট স্কেল ফিক্স এবং অ্যাপের নিরাপত্তা বৃদ্ধি।"
         ],
         "en": [
-            "Quick Math Evaluator: Type == after any math expression to calculate results instantly inside the keyboard.",
-            "5x5 Extended Numpad: Optional 5x5 numpad layout with extra math operators and a toggle to show the = key beside zero.",
-            "Gradient Themes & 20 New Presets: Full gradient background support for Color and Dot Pop themes with 20 new color and gradient presets.",
-            "Cross-Language Voice Output: Choose between Auto Translate or Phonetic Script output in Cloud AI voice typing.",
-            "Liquid Glass UI & Animated Switches: Frosted glass backdrop in AI Agent Chat, smooth streaming reply reveals, and animated tap-glass switches.",
-            "Toolbar GIF & Kaomoji Buttons: Dedicated expression shortcuts on the toolbar, scrollable AI prompt bar, and cancelable quick AI actions.",
-            "Adaptive Top Overlays: Prevents top overlays from stacking awkwardly and keeps keyboard spacing comfortable.",
-            "Reorganized Settings Categories: Dedicated Glide & Gestures category and expanded Toolbar, Emoji & Rows organization.",
-            "Double-Tap Caps Lock & Shift Haptics: New Double-tap Caps Lock option with crisp haptic feedback on Shift lock and unlock.",
-            "Typing, Font & Clipboard Fixes: Fancy fonts on custom Latin layouts, unified case cycling, tighter emoji row spacing, new Undo/Redo icons, and stability fixes."
+            "Mukto (Phonetic) Layout Pack (Beta): Lightweight, downloadable, and auto-updating Bengali phonetic layout supporting clean lowercase typing without Shift or capital letters.",
+            "Keymap Hub & Live Practice: Dedicated hub and live practice page to search, filter by group, and learn both Avro and Mukto Phonetic rules.",
+            "Frosted Glass Live Blur (Android 12+): Real-time translucent background blur with Blur Radius, Transparency, Key Opacity, Seamless Navigation Bar, and Key Corner Radius (Auto / Fixed / 0–24 dp) controls.",
+            "14 New Classic Themes: Vintage Typewriter (live plunger mechanics & Light/Dark/Auto modes), Typewriter Classic, Pixel Retro, Pixel Pocket, Frost Snow (pine art, snow caps & snowman), Warm Clay & Matcha, Pookie Pink, Classic Chocolate, RGB Wave (Dark/Light), Retro Cream RGB, Cyber Matrix, Spider Web (animated spiders & sculpted icons), and Haunted Ghost.",
+            "4 New Keycap Shapes & Pixel Fonts: Added Soft 3D, Pixel 3D, Typewriter, and Cyber Tab keycap shapes, plus Mukto Pixel Mixed Regular & Light fonts.",
+            "Snow Village & Spider Web Effects: Alpine snow village scene with cottages, lampposts, and waving snowman above the toolbar, plus animated Spider Web keypress effects.",
+            "Global Key Bounce & RGB Wave: Elastic spring bounce across all keys, toolbar buttons, and Emoji/Kaomoji/GIF pickers, plus RGB font wave extended to More tools and bouncing keys.",
+            "System Text Selection Menu (Mukto AI): Select text in any app to launch AI actions, Translation, PIN-protected Secret Chat, and Font Styles from the Cut/Copy menu, with a dedicated Settings toggle.",
+            "Clipboard 48h/72h Expiry, Grid Menu & Serial Numbers: Added 48h/72h expiry options, responsive grid menu clamped cleanly within screen bounds, and reverse serial numbering (1, 2, 3…) that never shifts.",
+            "Numpad (=) Upgrade & Panel Auto-Reset: Places = cleanly in the right operator column without shrinking Space, plus auto-return to alpha layout after sending from Symbol, Emoji, Kaomoji, or normal Numpad.",
+            "Smart Globe, Edit Hints & Typing Guard: Smart previous-layout Globe toggle, optional Z/X/C/V edit action hints, and spacebar guard to prevent overwriting manually edited words.",
+            "Smart Push Notifications: Separate toggles in App Settings for App Updates, Feature Tips, and Festive Themes & Events.",
+            "Session Continuity, Spacing & Fixes: Theme quick-apply toggle, instant emoji font refresh, continuous typing session tracking across field restarts, cleaner trailing space handling, strengthened backup privacy, and UI polish."
         ]
     }
 }
