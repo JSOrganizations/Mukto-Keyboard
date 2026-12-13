@@ -2,7 +2,7 @@
   "version": 2,
   "categories": {
     "voice_engine": {
-      "gemini": "https://www.youtube.com/@JSOrganization",
+      "gemini": null,
       "groq": null,
       "sarvam": null,
       "elevenlabs": null,
