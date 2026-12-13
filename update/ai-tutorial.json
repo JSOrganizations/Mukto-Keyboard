@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "categories": {
+    "voice_engine": {
+      "gemini": null,
+      "groq": null,
+      "sarvam": null,
+      "elevenlabs": null,
+      "deepgram": null
+    }
+  }
+}
