@@ -1,25 +1,35 @@
 {
-    "latest_version_code": 57,
-    "latest_version_name": "5.6.1",
+    "latest_version_code": 64,
+    "latest_version_name": "5.6.8",
     "play_store_url": "https://play.google.com/store/apps/details?id=com.mukto.keyboard",
     "whats_new": {
         "bn": [
-            "টাইপরাইটার ক্লাসিক মোড সিলেকশন: টাইপরাইটার ক্লাসিক থিমেও এখন সমান আকৃতির কার্ডের মাধ্যমে Light, Dark এবং Auto (ফোনের মোড অনুযায়ী) বাছাই করার সুবিধা।",
-            "এআই চ্যাটে মাল্টি-স্ক্রিপ্ট ফন্ট সাপোর্ট: এআই চ্যাটের উত্তরে বাংলা, ইংরেজি, আরবি, উর্দু কিংবা হ্যান্ডরাইটিং ফন্ট মিশ্রিত থাকলেও আপনার চালু থাকা ফন্ট অনুযায়ী নিখুঁতভাবে দেখায়।",
-            "তাৎক্ষণিক হ্যান্ডরাইটিং আপডেট: হ্যান্ডরাইটিং স্টুডিওতে আগে আঁকা কোনো অক্ষর পরিবর্তন করলে বা নতুন করে লিখলে কিবোর্ডে সাথে সাথেই রিফ্রেশ হয়।",
-            "স্মুথ টাইপিং ও পারফরম্যান্স অপটিমাইজেশন: বড় ইনপুট ফিল্ডে টাইপ করার সময় মেমরি ও Undo প্রসেসিং হালকা করা হয়েছে, ফলে টাইপিং আরও দ্রুত ও ল্যাগ-মুক্ত হয়েছে।",
-            "লো-এন্ড ডিভাইস পারফরম্যান্স পরামর্শ: ভারী অ্যানিমেটেড, ভিডিও বা গ্লাস/ব্লার থিম বাছাইয়ের সময় বাজেট ডিভাইসে মসৃণ অভিজ্ঞতার জন্য হালকা থিম ব্যবহারের পরামর্শ।",
-            "ক্লিন ইংরেজি নাম্বার রো: সেটিংসে ইংরেজি সিম্বল হিন্ট বন্ধ রাখলে নাম্বার রো-এর ওপরের বাড়তি সেকেন্ডারি হিন্টগুলো স্বয়ংক্রিয়ভাবে লুকানো থাকে।",
-            "ডিকশনারি উন্নয়ন, থিম কনট্রাস্ট ও ক্র্যাশ ফিক্স: ফোনেটিক শব্দভাণ্ডার আপডেট, সাইবার ম্যাট্রিক্স ও ক্লাসিক থিমের এক্সপ্রেশন ট্যাবের স্পষ্টতা উন্নতি এবং ছোট বাটনে সাইবার ট্যাব ও ৩ডি কী-ক্যাপের ক্র্যাশ সমাধান।"
+            "বিজয় দিবসের থিম, নতুন ফ্যান্সি ফন্ট",
+            "Sarvam, ElevenLabs ও Deepgram ভয়েস",
+            "কথা বলতে বলতেই লেখা উঠবে AI Cloud ভয়েসে",
+            "Google আর AI ভয়েসের আলাদা মাইক বাটন",
+            "জাতীয় ও প্রভাতে কার আগে চাপার সুবিধা",
+            "লেখা শব্দ সাজেশন বারে, পছন্দ মনে রাখবে",
+            "EN-BN আরও দ্রুত, শর্টকাট বাগ ঠিক",
+            "অভ্র/মুক্ত সাব-কীতে বাংলা ও ইংরেজি সংখ্যা",
+            "কাওমোজিতে নতুন Symbols ক্যাটাগরি",
+            "API Key-তে নোট লিখে রাখা যাবে",
+            "ফিজিক্যাল কিবোর্ডে অভ্র ও মুক্ত",
+            "থিম, কনট্রাস্টসহ আরও বাগ ফিক্স"
         ],
         "en": [
-            "Typewriter Classic Modes: Added Light, Dark, and Auto (follow phone mode) selection with balanced mode cards for the Typewriter Classic theme.",
-            "Multi-Script AI Agent Chat: Mixed-script AI replies (Bangla, English, Arabic, Urdu, and Handwriting) now automatically render with your active font styles.",
-            "Instant Handwriting Refresh: Redrawing or overwriting an existing handwritten letter immediately refreshes across the keyboard.",
-            "Typing Speed & Smoothness: Optimized undo snapshot timing and lightweight ID handling for faster, lag-free typing in long text fields.",
-            "Low-End Device Performance Notice: Added a helpful performance tip when picking heavy animated, video, or blur themes on budget devices.",
-            "Clean English Number Row: Secondary hints on the English number row are now cleanly hidden whenever symbol hints are disabled.",
-            "Dictionary, Contrast & Crash Fixes: Refined phonetic suggestions, improved text/icon contrast on Cyber Matrix and Classic expression tabs, plus fixed rare Cyber Tab and 3D keycap crashes on tiny key bounds."
+            "Victory Day theme, new fancy fonts",
+            "Sarvam, ElevenLabs & Deepgram voice",
+            "Words appear live in AI Cloud voice",
+            "Separate mic buttons for Google and AI",
+            "Type kar signs first in Jatiyo & Probhat",
+            "Typed word in suggestion bar, choices remembered",
+            "Faster EN-BN, shortcut bug fixed",
+            "Bangla & English digits in Avro/Mukto sub-keys",
+            "New Symbols category in kaomoji",
+            "Add a note to each API key",
+            "Avro & Mukto on physical keyboards",
+            "Theme, contrast and more bug fixes"
         ]
     }
 }
