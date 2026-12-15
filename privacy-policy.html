@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="bn" data-lang="bn">
+<html lang="en" data-lang="en" data-default-lang="en">
 
 <head>
     <meta charset="UTF-8" />
@@ -96,7 +96,7 @@
     </script>
 </head>
 
-<body class="lang-bn">
+<body class="lang-en">
 
     <nav class="site-nav" aria-label="Primary Navigation">
         <a href="index.html" class="nav-brand">
@@ -332,7 +332,7 @@
                     <strong>Urdu (اردو — RTL with Urdu dictionary)</strong>, your own <strong>Custom JSON Layouts</strong>,
                     <strong>USB/OTG/Bluetooth Hardware Keyboards</strong>, the <strong>Calculator Numpad</strong>, <strong>Glide Typing trails</strong> (powered by our 100% on-device offline prediction engine), <strong>Text Repeater</strong>,
                     and <strong>Fancy Unicode Fonts</strong> is processed strictly inside your phone's volatile memory (RAM)
-                    to deliver text to your active app via Android's standard <code>InputConnection</code> API.</p>
+                    to deliver text to your active app via Android's standard input API.</p>
                 <p class="lang-bn">আপনি <strong>ইংরেজি (QWERTY)</strong>, <strong>অভ্র ফোনেটিক</strong>, <strong>বাংলিশ
                         ট্রান্সলিটারেশন (EN → BN)</strong>, <strong>সরাসরি বাংলা ও ইংরেজি হস্তলেখা</strong>,
                     <strong>প্রভাত</strong>, <strong>সরাসরি বাংলা বর্ণানুক্রমিক</strong>, <strong>জাতীয় (Jatiya)</strong>,
@@ -378,14 +378,14 @@
                     </li>
                     <li>
                         <span class="lang-en"><strong>Browser Incognito / Private Mode Respect:</strong> Mukto Keyboard
-                            honors Android's <code>IME_FLAG_NO_PERSONALIZED_LEARNING</code> flag requested by Chrome
+                            honors the no-personalized-learning request from Chrome
                             Incognito, Firefox Private Browsing, Brave, DuckDuckGo, and secure messengers—zero words or
                             bigrams are written to local storage during private sessions.</span>
                         <span class="lang-bn"><strong>ইনকগনিটো ও প্রাইভেট ব্রাউজিং সম্মাননা:</strong> ক্রোম ইনকগনিটো বা
-                            যেকোনো ব্রাউজারের প্রাইভেট ট্যাবে (<code>IME_FLAG_NO_PERSONALIZED_LEARNING</code>) টাইপ করার
+                            যেকোনো ব্রাউজারের প্রাইভেট ট্যাবে টাইপ করার
                             সময় কিবোর্ড ফোনের লোকাল ডিকশনারিতেও কোনো শব্দ সংরক্ষণ করে না।</span>
                         <span class="lang-bl"><strong>Incognito o Private Mode Sommanona:</strong> Chrome Incognito ba
-                            browser-er Private Tab-e (<code>IME_FLAG_NO_PERSONALIZED_LEARNING</code>) type korar somoy
+                            browser-er Private Tab-e type korar somoy
                             keyboard phone-er local dictionary-teo kono shobdo save kore na.</span>
                     </li>
                 </ul>
@@ -513,14 +513,14 @@
                                 <td><strong>Custom Fonts Library</strong></td>
                                 <td>
                                     <span class="lang-en">User-imported .ttf, .otf, and batch .zip font files saved
-                                        inside your app-private <code>custom_fonts/</code> directory for Bengali,
+                                        inside the app's private storage for Bengali,
                                         English, and Emoji keys, plus built-in preset selections (Kalpurush,
                                         Atma).</span>
                                     <span class="lang-bn">বাংলা, ইংরেজি ও ইমোজি কি-এর জন্য ব্যবহারকারীর ইমপোর্ট করা
-                                        .ttf, .otf এবং ব্যাচ .zip ফন্ট ফাইল (অ্যাপের নিজস্ব <code>custom_fonts/</code>
+                                        .ttf, .otf এবং ব্যাচ .zip ফন্ট ফাইল (অ্যাপের নিজস্ব
                                         ডিরেক্টরিতে), এবং বিল্ট-ইন প্রিসেট (কালপুরুষ, আত্মা)।</span>
                                     <span class="lang-bl">Bangla, English o Emoji key-r jonno user-er import kora .ttf,
-                                        .otf o batch .zip font file (app-er <code>custom_fonts/</code> folder-e), ebong
+                                        .otf o batch .zip font file (app-er private storage-e), ebong
                                         preset font (Kalpurush, Atma).</span>
                                 </td>
                                 <td>
@@ -679,8 +679,8 @@
                         <span class="lang-bl"><strong>1. In-Keyboard AI Writing Actions &amp; Toolbar Shortcuts:</strong> 10-ti built-in transform (<em>Fix Grammar, Bangla to English Translation, Rephrase, Email, Social Post, Friendly, Sadhu → Cholito, Bangla → Banglish, Expand, Shorten</em>) ebong toolbar-e pin kora jabe emon custom prompt.</span>
                     </li>
                     <li>
-                        <span class="lang-en"><strong>2. Smart AI Voice Optimizer &amp; Optional Cloud Voice Engine:</strong> When Voice AI Formatting is enabled, transcribed text is sent to your configured Cloud AI API to remove filler hesitations and insert natural punctuation for <strong>Bangla, English, Arabic, and Urdu</strong> (with offline rule-based <code>SmartVoiceTextOptimizer</code> fallback). Additionally, if you choose <strong>Cloud AI Voice Engine</strong> (useful on non-GMS or custom-ROM devices without system speech recognition), your temporary voice clip is sent directly over encrypted HTTPS to your own configured <strong>Google Gemini</strong>, <strong>Groq Whisper</strong>, <strong>Sarvam</strong>, <strong>ElevenLabs</strong> or <strong>Deepgram</strong> API key for transcription, and never touches any JS Organization server.</span>
-                        <span class="lang-bn"><strong>২. স্মার্ট AI ভয়েস অপ্টিমাইজার ও ঐচ্ছিক ক্লাউড ভয়েস ইঞ্জিন:</strong> ভয়েস এআই ফরম্যাটিং চালু থাকলে ডিভাইসে রূপান্তরিত টেক্সটটি আপনার এআই এপিআইতে পাঠিয়ে <strong>বাংলা, ইংরেজি, আরবি ও উর্দু</strong> ভাষায় সঠিক যতিচিহ্ন (দাঁড়ি ।, কমা ,, ؟) ও ব্যাকরণ সাজানো হয় (অফলাইনে <code>SmartVoiceTextOptimizer</code> রুলস fallback রয়েছে)। এছাড়া নন-জিএমএস বা কাস্টম রম ফোনের জন্য আপনি যদি <strong>ক্লাউড এআই ভয়েস ইঞ্জিন</strong> চালু করেন, তবে সাময়িক অডিও ক্লিপটি সরাসরি HTTPS-এ কেবল আপনার নিজস্ব <strong>Google Gemini</strong>, <strong>Groq Whisper</strong>, <strong>Sarvam</strong>, <strong>ElevenLabs</strong> বা <strong>Deepgram</strong> এপিআইতে যায়—JS Organization-এর কোনো সার্ভারে নয়।</span>
+                        <span class="lang-en"><strong>2. Smart AI Voice Optimizer &amp; Optional Cloud Voice Engine:</strong> When Voice AI Formatting is enabled, transcribed text is sent to your configured Cloud AI API to remove filler hesitations and insert natural punctuation for <strong>Bangla, English, Arabic, and Urdu</strong> (with an offline rule-based fallback). Additionally, if you choose <strong>Cloud AI Voice Engine</strong> (useful on non-GMS or custom-ROM devices without system speech recognition), your temporary voice clip is sent directly over encrypted HTTPS to your own configured <strong>Google Gemini</strong>, <strong>Groq Whisper</strong>, <strong>Sarvam</strong>, <strong>ElevenLabs</strong> or <strong>Deepgram</strong> API key for transcription, and never touches any JS Organization server.</span>
+                        <span class="lang-bn"><strong>২. স্মার্ট AI ভয়েস অপ্টিমাইজার ও ঐচ্ছিক ক্লাউড ভয়েস ইঞ্জিন:</strong> ভয়েস এআই ফরম্যাটিং চালু থাকলে ডিভাইসে রূপান্তরিত টেক্সটটি আপনার এআই এপিআইতে পাঠিয়ে <strong>বাংলা, ইংরেজি, আরবি ও উর্দু</strong> ভাষায় সঠিক যতিচিহ্ন (দাঁড়ি ।, কমা ,, ؟) ও ব্যাকরণ সাজানো হয় (অফলাইনে  রুলস fallback রয়েছে)। এছাড়া নন-জিএমএস বা কাস্টম রম ফোনের জন্য আপনি যদি <strong>ক্লাউড এআই ভয়েস ইঞ্জিন</strong> চালু করেন, তবে সাময়িক অডিও ক্লিপটি সরাসরি HTTPS-এ কেবল আপনার নিজস্ব <strong>Google Gemini</strong>, <strong>Groq Whisper</strong>, <strong>Sarvam</strong>, <strong>ElevenLabs</strong> বা <strong>Deepgram</strong> এপিআইতে যায়—JS Organization-এর কোনো সার্ভারে নয়।</span>
                         <span class="lang-bl"><strong>2. Smart AI Voice Optimizer o Optional Cloud Voice Engine:</strong> Voice AI formatting on thakle transcribed text apnar Cloud AI API-te pathiye <strong>Bangla, English, Arabic o Urdu</strong>-te punctuation thik kora hoy (offline fallback shoho). Ar apni <strong>Cloud AI Voice Engine</strong> beche nile (non-GMS device-er jonno), temporary voice clip shorashori apnar nijer <strong>Google Gemini</strong>, <strong>Groq Whisper</strong>, <strong>Sarvam</strong>, <strong>ElevenLabs</strong> ba <strong>Deepgram</strong> API-te jay—JS Organization server-e noy.</span>
                     </li>
                     <li>
@@ -736,30 +736,27 @@
             <div class="section-body">
                 <p class="lang-en">Mukto Keyboard's built-in GIF panel lets you browse trending reactions, 14 quick
                     emotion categories, and search GIFs in English or Bangla (e.g., <em>হাসি, ভালোবাসা, ধন্যবাদ,
-                        পার্টি</em>). Network requests to the <strong>GIPHY API</strong> (<code>gif-p.jsorganization-official.workers.dev (our Cloudflare Worker proxy to GIPHY)</code>)
+                        পার্টি</em>). Network requests to the <strong>GIPHY API</strong> (through our proxy)
                     occur <strong>only when you open the GIF tab or type inside the GIF search box</strong>.</p>
                 <p class="lang-bn">মুক্ত কিবোর্ডের বিল্ট-ইন GIF প্যানেল থেকে ট্রেন্ডিং রিঅ্যাকশন, ১৪টি দ্রুত ক্যাটাগরি
                     এবং বাংলা বা ইংরেজি শব্দে (যেমন <em>হাসি, ভালোবাসা, ধন্যবাদ, পার্টি</em>) জিআইএফ খোঁজা যায়।
-                    <strong>GIPHY API</strong> (<code>gif-p.jsorganization-official.workers.dev (our Cloudflare Worker proxy to GIPHY)</code>)-এর সাথে সংযোগ কেবল তখনই ঘটে <strong>যখন আপনি
+                    <strong>GIPHY API</strong> (আমাদের proxy হয়ে)-এর সাথে সংযোগ কেবল তখনই ঘটে <strong>যখন আপনি
                         নিজে GIF ট্যাব খোলেন বা GIF সার্চ বক্সে কিছু লেখেন</strong>।</p>
                 <p class="lang-bl">Mukto Keyboard-er built-in GIF panel theke trending reaction, 14-ti quick category
                     ebong Bangla ba English shobde GIF khoja jay. <strong>GIPHY API</strong>
-                    (<code>gif-p.jsorganization-official.workers.dev (our Cloudflare Worker proxy to GIPHY)</code>)-er sathe connection kebol tokhoni hoy <strong>jokhon apni nije GIF tab
+                    (through our proxy)-er sathe connection kebol tokhoni hoy <strong>jokhon apni nije GIF tab
                         kholen ba GIF search box-e likhen</strong>.</p>
                 <ul class="policy-list">
                     <li>
                         <span class="lang-en"><strong>Strict Isolation from Normal Typing:</strong> Regular messages
-                            typed in your chats are never sent to GIPHY. All requests enforce family-safe
-                            <code>rating=g</code> content filtering, cache results in RAM for up to 20 minutes to
-                            minimize network requests, and store any shared animation temporarily in
-                            <code>cache/shared_gifs/</code> strictly to hand off the file to your messenger app.</span>
+                            typed in your chats are never sent to GIPHY. All requests enforce family-safe content filtering, cache results in RAM for up to 20 minutes to
+                            minimize network requests, and store any shared animation temporarily only to hand off the file to your messenger app.</span>
                         <span class="lang-bn"><strong>সাধারণ টাইপিং থেকে সম্পূর্ণ আলাদা:</strong> আপনার চ্যাটের সাধারণ
-                            কোনো লেখা কখনোই GIPHY-তে যায় না। প্রতিটি অনুরোধে ফ্যামিলি-সেফ <code>rating=g</code> ফিল্টার
-                            ব্যবহৃত হয় এবং মেসেঞ্জারে পাঠানোর জন্য সাময়িক ক্যাশ (<code>cache/shared_gifs/</code>)
+                            কোনো লেখা কখনোই GIPHY-তে যায় না। প্রতিটি অনুরোধে ফ্যামিলি-সেফ ফিল্টার
+                            ব্যবহৃত হয় এবং মেসেঞ্জারে পাঠানোর জন্য সাময়িক ক্যাশ
                             ব্যবহৃত হয়।</span>
                         <span class="lang-bl"><strong>Normal Typing Theke Shompurno Alada:</strong> Apnar chat-er
-                            sadharon lekha kokhonoi GIPHY-te jay na. Protiti request-e family-safe <code>rating=g</code>
-                            filter thake ebong share korar jonno temporary <code>cache/shared_gifs/</code> cache babohar
+                            sadharon lekha kokhonoi GIPHY-te jay na. Protiti request-e family-safe filter thake ebong share korar jonno temporary cache babohar
                             hoy.</span>
                     </li>
                 </ul>
@@ -820,11 +817,11 @@
             </div>
             <div class="section-body">
                 <p class="lang-en">The <code>RECORD_AUDIO</code> permission is requested strictly when you tap the
-                    microphone icon for Voice Typing. Mukto Keyboard supports <strong>Auto</strong>, <strong>System Speech</strong>, and optional <strong>Cloud AI Voice Engine</strong> modes. By default on standard GMS devices, speech-to-text is delegated directly to Android's built-in system speech recognizer. Mukto Keyboard never activates the microphone in the background, never keeps permanent audio recordings, and never uploads audio to JS Organization servers.</p>
+                    microphone icon for Voice Typing. Mukto Keyboard has two voice modes: <strong>System Speech (Google)</strong> and the optional <strong>AI Speech Engine</strong>. System Speech is the default, using your phone's built-in Android speech service. Mukto Keyboard never activates the microphone in the background, never keeps permanent audio recordings, and never uploads audio to JS Organization servers.</p>
                 <p class="lang-bn">আপনি ভয়েস টাইপিংয়ের জন্য মাইক্রোফোন আইকনে ট্যাপ করলেই কেবল
-                    <code>RECORD_AUDIO</code> পারমিশন চাওয়া হয়। মুক্ত কিবোর্ডে <strong>অটো (Auto)</strong>, <strong>সিস্টেম স্পিচ</strong> এবং ঐচ্ছিক <strong>ক্লাউড এআই ভয়েস ইঞ্জিন</strong> মোড রয়েছে। সাধারণ ডিভাইসে এটি সরাসরি আপনার ফোনের ডিফল্ট অ্যান্ড্রয়েড স্পিচ সার্ভিস ব্যবহার করে। মুক্ত কিবোর্ড কখনোই ব্যাকগ্রাউন্ডে মাইক্রোফোন চালু রাখে না, স্থায়ীভাবে কোনো অডিও ফাইল জমা রাখে না বা JS Organization-এর কোনো সার্ভারে অডিও পাঠায় না।</p>
+                    <code>RECORD_AUDIO</code> পারমিশন চাওয়া হয়। মুক্ত কিবোর্ডে দুটি ভয়েস মোড রয়েছে: <strong>সিস্টেম স্পিচ (Google)</strong> এবং ঐচ্ছিক <strong>AI Speech Engine</strong>। ডিফল্ট হলো সিস্টেম স্পিচ, যা ফোনের অ্যান্ড্রয়েড স্পিচ সার্ভিস ব্যবহার করে। কিবোর্ড কখনো ব্যাকগ্রাউন্ডে মাইক্রোফোন চালু করে না, স্থায়ীভাবে অডিও রেকর্ড রাখে না এবং JS Organization-এর সার্ভারে অডিও পাঠায় না।</p>
                 <p class="lang-bl">Apni Voice Typing-er jonno microphone icon-e tap korlei kebol
-                    <code>RECORD_AUDIO</code> permission chawa hoy. Mukto Keyboard-e <strong>Auto</strong>, <strong>System Speech</strong> o optional <strong>Cloud AI Voice Engine</strong> royeche. Sadharon device-e eti Android-er system speech recognizer babohar kore; background-e kokhonoi audio record ba JS Organization server-e upload kora hoy na.</p>
+                    <code>RECORD_AUDIO</code> permission chawa hoy. Mukto Keyboard-e duti voice mode royeche: <strong>System Speech (Google)</strong> o optional <strong>AI Speech Engine</strong>. Default holo System Speech, ja phone-er Android speech service babohar kore; background-e kokhonoi audio record ba JS Organization server-e upload kora hoy na.</p>
 
                 <ul class="policy-list">
                     <li>
@@ -833,9 +830,9 @@
                         <span class="lang-bl"><strong>System Speech + AI Polishing:</strong> System Speech mode-e speech-to-text howar por <em>Smart AI Voice Optimization</em> on thakle kebol transcribed text-ti <strong>Bangla, English, Arabic o Urdu</strong> punctuation thik korte babohar hoy.</span>
                     </li>
                     <li>
-                        <span class="lang-en"><strong>Optional Cloud AI Voice Engine (For Non-GMS / Custom ROMs):</strong> If you select <em>Cloud AI Voice</em> (or use <em>Auto</em> on a device without Google Speech Services and configure a BYOK voice key), Mukto Keyboard briefly records a temporary 16 kHz AAC clip (<code>mukto_cloud_voice.m4a</code>, max 60s) in app cache, deletes the cache file immediately after reading it into RAM, and transmits the audio bytes directly over encrypted HTTPS to your own configured <strong>Google Gemini</strong>, <strong>Groq Whisper</strong>, <strong>Sarvam</strong>, <strong>ElevenLabs</strong> or <strong>Deepgram</strong> API key for transcription.</span>
-                        <span class="lang-bn"><strong>ঐচ্ছিক ক্লাউড এআই ভয়েস ইঞ্জিন (নন-জিএমএস / চাইনিজ বা কাস্টম রমের জন্য):</strong> গুগল স্পিচ সার্ভিসহীন ডিভাইসে বা আপনি নিজে <em>ক্লাউড এআই ভয়েস</em> মোড বেছে নিলে কিবোর্ড সাময়িকভাবে অ্যাপ ক্যাশে একটি ১৬ kHz অডিও ক্লিপ (<code>mukto_cloud_voice.m4a</code>, সর্বোচ্চ ৬০ সেকেন্ড) রেকর্ড করে, তা র‍্যামে পড়ামাত্রই ক্যাশ ফাইলটি সাথে সাথে মুছে ফেলে এবং সরাসরি এনক্রিপ্টেড HTTPS-এ আপনার নিজস্ব <strong>Google Gemini</strong>, <strong>Groq Whisper</strong>, <strong>Sarvam</strong>, <strong>ElevenLabs</strong> বা <strong>Deepgram</strong> এপিআই কী-তে ট্রান্সক্রিপশনের জন্য পাঠায়।</span>
-                        <span class="lang-bl"><strong>Optional Cloud AI Voice Engine (Non-GMS / Custom ROM-er jonno):</strong> Apni <em>Cloud AI Voice</em> select korle temporary 16 kHz audio clip (<code>mukto_cloud_voice.m4a</code>) cache-e toiri hoye RAM-e read howar sathe sathe delete hoye jay ebong shorashori HTTPS-e apnar nijer <strong>Google Gemini</strong>, <strong>Groq Whisper</strong>, <strong>Sarvam</strong>, <strong>ElevenLabs</strong> ba <strong>Deepgram</strong> API-te jay.</span>
+                        <span class="lang-en"><strong>Optional Cloud AI Voice Engine (For Non-GMS / Custom ROMs):</strong> If you select the <em>AI Speech Engine</em> with your own BYOK voice key, the audio is recorded temporarily in the app cache (max 60 seconds), deleted after it is sent, and transmitted directly over encrypted HTTPS to your own configured <strong>Google Gemini</strong>, <strong>Groq Whisper</strong>, <strong>Sarvam</strong>, <strong>ElevenLabs</strong> or <strong>Deepgram</strong> API key for transcription. With streaming, audio is sent directly and no file is kept.</span>
+                        <span class="lang-bn"><strong>ঐচ্ছিক ক্লাউড এআই ভয়েস ইঞ্জিন (নন-জিএমএস / কাস্টম রমের জন্য):</strong> নিজের BYOK ভয়েস কী দিয়ে <em>AI Speech Engine</em> বেছে নিলে অডিও সাময়িকভাবে অ্যাপের cache-এ রেকর্ড হয় (সর্বোচ্চ ৬০ সেকেন্ড), পাঠানোর পর মুছে ফেলা হয়, এবং সরাসরি এনক্রিপ্টেড HTTPS-এ আপনার নিজের <strong>Google Gemini</strong>, <strong>Groq Whisper</strong>, <strong>Sarvam</strong>, <strong>ElevenLabs</strong> বা <strong>Deepgram</strong> কী দিয়ে ট্রান্সক্রিপশনের জন্য পাঠানো হয়। Streaming-এ অডিও সরাসরি পাঠানো হয়, কোনো ফাইল রাখা হয় না।</span>
+                        <span class="lang-bl"><strong>Optional Cloud AI Voice Engine (Non-GMS / Custom ROM-er jonno):</strong> Apni <em>AI Speech Engine</em> select korle audio shamoyikbhabe app cache-e record hoy (shorboccho 60 second), pathanor por muche fela hoy, ebong shorashori HTTPS-e apnar nijer <strong>Google Gemini</strong>, <strong>Groq Whisper</strong>, <strong>Sarvam</strong>, <strong>ElevenLabs</strong> ba <strong>Deepgram</strong> API-te jay. Streaming-e audio shorashori pathano hoy, kono file rakha hoy na.</span>
                     </li>
                 </ul>
             </div>
@@ -894,7 +891,7 @@
                         <span class="lang-en"><strong>Smart Clipboard Manager:</strong> Keeps up to 50 recent copied
                             text clips plus any clips you pin inside local device storage, with configurable
                             auto-expiry. Clips flagged by Android 13+ as sensitive
-                            (<code>ClipDescription.EXTRA_IS_SENSITIVE</code>, such as password-manager copies) are
+                            (such as password-manager copies) are
                             excluded from history by default; you can change this in Settings if you choose to allow sensitive clips.</span>
                         <span class="lang-bn"><strong>স্মার্ট ক্লিপবোর্ড ম্যানেজার:</strong> সাম্প্রতিক সর্বোচ্চ ৫০টি
                             কপি করা টেক্সট এবং আপনার পিন করা ক্লিপগুলো শুধুমাত্র ফোনের লোকাল স্টোরেজে রাখে।
@@ -1011,9 +1008,9 @@
 
                 <ul class="policy-list">
                     <li>
-                        <span class="lang-en"><strong>1. On-Device Local Crash Blackbox (Zero Network):</strong> Mukto Keyboard includes an enterprise-grade local Crash Blackbox logger (<code>CrashBlackbox</code>) that permanently writes unexpected fatal crashes, ANRs, and coroutine errors strictly to internal app sandbox storage (<code>mukto_crash_blackbox.log</code>). It operates with <strong>zero network connectivity</strong>, a strict 50 KB file cap (FIFO rolling buffer retaining only the 3 latest sessions), and crash loop suppression. Under Settings &gt; Crash Logs, you can inspect all recorded technical reports, test with a simulated error generator, clear logs instantly, copy to clipboard, or voluntarily share the log file with our support team via FileProvider/Telegram/email.</span>
-                        <span class="lang-bn"><strong>১. অন-ডিভাইস লোকাল ক্র্যাশ ব্ল্যাকবক্স (জিরো নেটওয়ার্ক):</strong> কিবোর্ডে রয়েছে সম্পূর্ণ নিজস্ব ও লোকাল ক্র্যাশ ব্ল্যাকবক্স লগার (<code>CrashBlackbox</code>), যা অনাকাঙ্ক্ষিত কোনো ক্র্যাশ, এএনআর (ANR) বা সিস্টেম এরর ঘটলে তৎক্ষণাৎ তা ফোনের ইন্টারনাল স্যান্ডবক্স ফাইলে (<code>mukto_crash_blackbox.log</code>) সংরক্ষণ করে। এতে <strong>কোনো ইন্টারনেট সংযোগ বা স্বয়ংক্রিয় ক্লাউড আপলোড নেই</strong>; ফাইলটি সর্বোচ্চ ৫০ কিলোবাইট এবং এতে শুধু সাম্প্রতিক ৩টি সেশনের কারিগরি লগ থাকে। আপনি কিবোর্ড সেটিংসের Crash Logs পেজ থেকে যেকোনো সময় তা দেখতে পারেন, টেস্ট এরর দিয়ে যাচাই করতে পারেন, কপি করতে পারেন এবং স্বেচ্ছায় টেলিগ্রাম বা ইমেইলে আমাদের সাপোর্ট টিমের কাছে সহায়তা চাইতে শেয়ার করতে পারেন।</span>
-                        <span class="lang-bl"><strong>1. On-Device Local Crash Blackbox (Zero Network):</strong> Unexpected crash ba ANR ghotle local <code>CrashBlackbox</code> shudhu phone-er internal storage-e (<code>mukto_crash_blackbox.log</code>) 50 KB limit-e log rakhe. Kono auto network upload nei. Settings theke dekha, copy kora ba support-e share kora jay.</span>
+                        <span class="lang-en"><strong>1. On-Device Local Crash Blackbox (Zero Network):</strong> Mukto Keyboard includes an enterprise-grade local Crash Blackbox logger that writes unexpected fatal crashes, ANRs, and coroutine errors strictly to the app's internal storage. It operates with <strong>zero network connectivity</strong>, a strict size cap, and crash loop suppression. Under Settings &gt; Crash Logs, you can inspect all recorded technical reports, test with a simulated error generator, clear logs instantly, copy to clipboard, or voluntarily share the log file with our support team via FileProvider/Telegram/email.</span>
+                        <span class="lang-bn"><strong>১. অন-ডিভাইস লোকাল ক্র্যাশ ব্ল্যাকবক্স (জিরো নেটওয়ার্ক):</strong> কিবোর্ডে রয়েছে সম্পূর্ণ নিজস্ব ও লোকাল ক্র্যাশ ব্ল্যাকবক্স লগার, যা অনাকাঙ্ক্ষিত কোনো ক্র্যাশ, এএনআর (ANR) বা সিস্টেম এরর ঘটলে তৎক্ষণাৎ তা ফোনের ইন্টারনাল স্যান্ডবক্স ফাইলে সংরক্ষণ করে। এতে <strong>কোনো ইন্টারনেট সংযোগ বা স্বয়ংক্রিয় ক্লাউড আপলোড নেই</strong>; ফাইলটি সর্বোচ্চ ৫০ কিলোবাইট এবং এতে শুধু সাম্প্রতিক ৩টি সেশনের কারিগরি লগ থাকে। আপনি কিবোর্ড সেটিংসের Crash Logs পেজ থেকে যেকোনো সময় তা দেখতে পারেন, টেস্ট এরর দিয়ে যাচাই করতে পারেন, কপি করতে পারেন এবং স্বেচ্ছায় টেলিগ্রাম বা ইমেইলে আমাদের সাপোর্ট টিমের কাছে সহায়তা চাইতে শেয়ার করতে পারেন।</span>
+                        <span class="lang-bl"><strong>1. On-Device Local Crash Blackbox (Zero Network):</strong> Unexpected crash ba ANR ghotle local crash log shudhu phone-er internal storage-e size limit shoho rakha hoy. Kono auto network upload nei. Settings theke dekha, copy kora ba support-e share kora jay.</span>
                     </li>
                     <li>
                         <span class="lang-en"><strong>2. Strict Zero Key-Logging Guarantee:</strong> Both the Local Blackbox and Firebase Crashlytics record exclusively non-PII technical telemetry: exception class name, stack trace, Android OS API level, device model, available memory, and storage statistics. <strong>Your keystrokes, typed words, clipboard items, Secret Chat messages, AI API keys, and personal identity are NEVER attached to crash reports.</strong></span>
@@ -1021,7 +1018,7 @@
                         <span class="lang-bl"><strong>2. Zero Key-Logging Guarantee:</strong> Kono crash log-ei user-er type kora okkhor, shobdo, clipboard, Secret Chat ba API key jay na; kebol technical stack trace o device model thake.</span>
                     </li>
                     <li>
-                        <span class="lang-en"><strong>3. Sanitized Cloud Diagnostics:</strong> Firebase Crashlytics is filtered by our internal sanitizer (<code>AppErrorReporter</code>) to purge routine offline network timeouts and is automatically purged by Google servers within 90 days.</span>
+                        <span class="lang-en"><strong>3. Sanitized Cloud Diagnostics:</strong> Firebase Crashlytics is filtered by our internal sanitizer to purge routine offline network timeouts and is automatically purged by Google servers within 90 days.</span>
                         <span class="lang-bn"><strong>৩. স্যানিটাইজড ক্লাউড ডায়াগনস্টিকস:</strong> অ্যাপের নিজস্ব স্যানিটাইজার সাধারণ অফলাইন টাইমআউট ফিল্টার করে এবং গুগলের সার্ভার ৯০ দিন পর তা স্বয়ংক্রিয়ভাবে স্থায়ীভাবে মুছে ফেলে।</span>
                         <span class="lang-bl"><strong>3. Sanitized Cloud Diagnostics:</strong> Offline timeout filter kora hoy ebong Firebase server 90 diner modhye auto delete kore dey.</span>
                     </li>
@@ -1039,7 +1036,7 @@
                     <h2 class="section-title lang-en">Complete Android Permissions Matrix</h2>
                     <h2 class="section-title lang-bn">অ্যান্ড্রয়েড পারমিশনসমূহের সম্পূর্ণ তালিকা ও কারণ</h2>
                     <h2 class="section-title lang-bl">Android Permission-somuher Shompurno Talika o Karon</h2>
-                    <div class="section-subtitle lang-en">Every permission declared in <code>AndroidManifest.xml</code>
+                    <div class="section-subtitle lang-en">Every permission the app declares
                         explained plainly</div>
                     <div class="section-subtitle lang-bn">অ্যাপে ব্যবহৃত প্রতিটি পারমিশনের স্বচ্ছ ও সহজ ব্যাখ্যা</div>
                     <div class="section-subtitle lang-bl">App-e babohrito protiti permission-er sohoj bakkha</div>
@@ -1228,19 +1225,19 @@
             <div class="section-body">
                 <p class="lang-en">Mukto Keyboard is safe for general audiences of all ages. We do not knowingly collect
                     personal information from children under 13 (or the applicable digital consent age in your country),
-                    enforce family-safe <code>rating=g</code> filters on GIF searches, include zero behavioral
+                    enforce family-safe filters on GIF searches, include zero behavioral
                     advertising SDKs, and fully satisfy <strong>GDPR</strong>, <strong>CCPA/CPRA</strong>, and
                     <strong>Google Play User Data &amp; Data Safety</strong> standards. If we ever revise this Privacy
                     Policy to reflect new app capabilities, we will update the "Last Updated" date at the top of this
                     page prior to release.</p>
                 <p class="lang-bn">মুক্ত কিবোর্ড সব বয়সের ব্যবহারকারীদের জন্য নিরাপদ। আমরা ১৩ বছরের কম বয়সী শিশু বা
                     কোনো ব্যবহারকারীর কাছ থেকেই কোনো ব্যক্তিগত তথ্য সংগ্রহ করি না, জিআইএফ সার্চে ফ্যামিলি-সেফ
-                    <code>rating=g</code> ফিল্টার ব্যবহার করি এবং কোনো বিজ্ঞাপনী ট্র্যাকার রাখি না। এটি
+                    family-safe ফিল্টার ব্যবহার করি এবং কোনো বিজ্ঞাপনী ট্র্যাকার রাখি না। এটি
                     <strong>GDPR</strong>, <strong>CCPA</strong> এবং <strong>Google Play Data Safety</strong>-এর সকল
                     মানদণ্ড অনুসরণ করে। ভবিষ্যতে নতুন কোনো ফিচারের কারণে এই নীতিমালা হালনাগাদ করা হলে উপরের 'সর্বশেষ
                     হালনাগাদ' তারিখ পরিবর্তন করে প্রকাশ করা হবে।</p>
                 <p class="lang-bl">Mukto Keyboard shob boyosher user-der jonno nirapod. Amra 13 bochorer kom boyoshi
-                    shishu ba kono user-er personal data collect kori na, GIF search-e <code>rating=g</code> filter
+                    shishu ba kono user-er personal data collect kori na, GIF search-e family-safe filter
                     rakhi ebong <strong>GDPR</strong>, <strong>CCPA</strong> o <strong>Google Play Data Safety</strong>
                     policy mene choli. Bhobishyote policy update hole uporer "Last Updated" tarikh update kora hobe.</p>
             </div>
@@ -1349,7 +1346,7 @@
         <i class="fa-solid fa-arrow-up"></i>
     </button>
 
-    <script src="lang.js?v=20261104v1"></script>
+    <script src="lang.js?v=20261215v1"></script>
     <script src="legal.js?v=20261104v1"></script>
 </body>
 

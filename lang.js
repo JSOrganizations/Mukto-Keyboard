@@ -3,6 +3,8 @@
 
     var LANGS = ['bn', 'en', 'bl'];
     var DEFAULT = 'bn';
+    var pageDefault = document.documentElement.getAttribute('data-default-lang');
+    if (LANGS.indexOf(pageDefault) !== -1) DEFAULT = pageDefault;
     var STORE_KEY = 'mukto.lang';
     var HTML_LANG = { bn: 'bn', en: 'en', bl: 'bn-Latn' };
     var current = DEFAULT;
@@ -18,6 +20,7 @@
     function readInitial() {
         var q = new URLSearchParams(window.location.search).get('language');
         if (valid(q)) return q;
+        if (pageDefault) return DEFAULT;
         var s = safeGet();
         if (valid(s)) return s;
         return DEFAULT;
@@ -158,7 +161,7 @@
             e.preventDefault();
             set(btn.getAttribute('data-lang-btn'));
         });
-        set(readInitial(), { silent: false });
+        set(readInitial(), { silent: !!pageDefault });
     }
 
     window.MuktoLang = {
