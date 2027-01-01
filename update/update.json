@@ -1,12 +1,12 @@
 {
-    "latest_version_code": 80,
-    "latest_version_name": "5.7.8",
+    "latest_version_code": 81,
+    "latest_version_name": "5.7.9",
     "play_store_url": "https://play.google.com/store/apps/details?id=com.mukto.keyboard",
     "whats_new": {
         "bn": [
-            "অফলাইন ভয়েস টাইপিং (৪টি ভাষা): ইন্টারনেট ও API কী ছাড়াই বাংলা, ইংরেজি, আরবি ও উর্দুতে অন-ডিভাইস ভয়েস টাইপিং এবং অফলাইন স্বয়ংক্রিয় বাংলা বিরামচিহ্ন।",
+            "অফলাইন ভয়েস টাইপিং (৪টি ভাষা) ও ডেডিকেটেড টুল: ইন্টারনেট ও API কী ছাড়াই বাংলা, ইংরেজি, আরবি ও উর্দুতে ভয়েস টাইপিং, যেকোনো সময় সরাসরি চালানোর আলাদা অফলাইন ভয়েস টুল (সবুজ ওয়েভ ইউআইসহ) এবং স্বয়ংক্রিয় বাংলা বিরামচিহ্ন।",
             "মুক্ত স্টিকার ও স্টিকার স্টোর: লাইভ প্রিভিউসহ বাংলা ও এক্সপ্রেসিভ স্টিকার প্যাক ডাউনলোড, আপডেট, রি-অর্ডার ও কিবোর্ডেই ইনলাইন ডাউনলোড।",
-            "কাস্টম স্টিকার ক্রিয়েটর: নিজের ছবি ও লেখা দিয়ে স্টিকার তৈরি—মাল্টি-টেক্সট, জুম/রোটেশন, গ্লো/ডার্ক/হার্ট কার্ড স্টাইল ও কাস্টম ফন্ট সাপোর্টসহ।",
+            "কাস্টম স্টিকার ও প্যাক ক্রিয়েটর: ছবি ও লেখা দিয়ে স্টিকার বানানো (মাল্টি-টেক্সট, জুম/রোটেশন, নতুন কার্ড স্টাইল ও কাস্টম ফন্ট) এবং নিজের পূর্ণাঙ্গ .muktosticker প্যাক তৈরি, এক্সপোর্ট, শেয়ার ও ইমপোর্ট (ক্রিয়েটর লকসহ)।",
             "২৪৯টি অনুবাদ ভাষা: ইন-কিবোর্ড অনুবাদকে ২৪৯টি ভাষায় বিস্তৃত করা হয়েছে, সাথে জনপ্রিয় ভাষাগুলো তালিকার শীর্ষে ও মসৃণ অনুবাদ।",
             "টুল টাইলস এডিটর ও ২টি পিন্ড টুল: লাইভ প্রিভিউসহ টুলবার, পিন্ড (সর্বোচ্চ ২টি, More বাটনসহ), মোর টুলস ও হিডেন সাজানো এবং কাস্টম লেআউট শেয়ার।",
             "মোর মেনু স্ক্রল মোড ও কুইক শর্টকাট: ভার্টিক্যাল স্ক্রল বা হরাইজন্টাল পেজ সোয়াইপ বেছে নেওয়ার অপশন, মোর মেনুতে টুল টাইলস বাটন এবং হোমে AI & Voice শর্টকাট।",
@@ -14,12 +14,12 @@
             "ভার্টিক্যাল ইমোজি স্ক্রল ও এক্সপ্রেশন বার: একটানা নিচে স্ক্রল করে ইমোজি দেখা, সুপারফাস্ট রেন্ডারিং, বড় আইকন ও ব্যাকস্পেস এবং স্টিকার ট্যাবে পিলিং অ্যানিমেশন।",
             "থিম স্টুডিও মাল্টি-সিলেক্ট ও পপ-আপ কালার: একসাথে একাধিক কী বাছাই করে ডিজাইন এবং আলাদা কীয়ের পপ-আপ ব্যাকগ্রাউন্ড ও টেক্সট কালার কন্ট্রোল।",
             "নতুন এক্সপ্রেসিভ লোডার ও আধুনিক ইউআই: স্প্ল্যাশ ও ডাউনলোডে ওয়েভি প্রোগ্রেস বার, GIF/মিডিয়া পিকারে শিমার স্কেলিটন এবং বর্ডারলেস সলিড বাটন ও একীভূত আইকন।",
-            "পরিচ্ছন্ন বাংলা, নেটওয়ার্ক ও স্ট্যাবিলিটি ফিক্স: বাংলা সাজেশন থেকে ১৮০+ অশালীন শব্দ অপসারণ, স্পষ্ট নেটওয়ার্ক এরর ও অটো-রিট্রাই, নামের অটো-ক্যাপিটালাইজেশন এবং ওয়েব এডিটর ও ক্র্যাশ ফিক্স।"
+            "পরিচ্ছন্ন বাংলা, নেটওয়ার্ক ও স্ট্যাবিলিটি ফিক্স: বাংলা সাজেশন থেকে ১৮০+ অশালীন শব্দ অপসারণ, তাৎক্ষণিক নেটওয়ার্ক চেক ও অটো-রিট্রাই, ৩-বাটন ন্যাভ বার স্পেসিং ও বটম বার জাম্প ফিক্স এবং ওয়েব এডিটর ও ক্র্যাশ ফিক্স।"
         ],
         "en": [
-            "On-Device Offline Voice Typing (4 Languages): Speak without internet or an API key in Bangla, English, Arabic, and Urdu, plus an offline Auto Bangla Punctuation model.",
+            "On-Device Offline Voice Typing (4 Languages) & Dedicated Tool: Speak without internet or an API key in Bangla, English, Arabic, and Urdu, launch anytime via the dedicated Offline Voice tool with emerald wave UI, plus Auto Bangla Punctuation.",
             "Mukto Stickers & Sticker Store: Browse, live-preview, download, update, and reorder Bangla and expressive sticker packs, including inline downloads inside the keyboard.",
-            "Custom Image & Text Sticker Creator: Liquid Glass sticker editor with multi-text editing, drag/scale/rotate, Glow/Dark/Heart card styles, and full custom font support.",
+            "Custom Sticker & Pack Creator: Create Image/Text stickers (multi-text, drag/scale/rotate, Glow/Dark/Heart cards & custom fonts) and build, export, share, and import full .muktosticker packs with creator-locked editing.",
             "249 Translator Languages: Expanded the in-keyboard Translator to 249 languages with popular high-usage languages prioritized at the top.",
             "Tool Tiles Editor & 2 Pinned Tools: Organize Toolbar, up to 2 Pinned tools (including More button), More Tools, and Hidden tiles with Live Toolbar Preview, plus one-tap Custom Layout sharing.",
             "More Menu Scroll Modes & Shortcuts: Switch between Vertical scroll or Horizontal paged swipe, quick Tool Tiles button in More Menu, and a new AI & Voice shortcut on Home.",
@@ -27,7 +27,7 @@
             "Vertical Emoji Scroll & Refreshed Expression Bar: Optional continuous vertical emoji scrolling with faster rendering, larger icons & backspace, and animated peeling Sticker tab.",
             "Theme Studio Multi-Select & Popup Colors: Edit multiple keys together in Theme Key Studio and customize per-key popup background and text colors.",
             "Expressive Loaders & Modern UI Polish: Wavy progress bars on splash & downloads, synchronized GIF/media shimmers, and unified borderless solid buttons & icons.",
-            "Cleaner Bangla, Smart Network & Fixes: Removed 180+ profane words from Bangla suggestions, clear localized network errors with auto-retry, person-name auto-cap, and web-editor & stability fixes."
+            "Cleaner Bangla, Smart Network & Fixes: Removed 180+ profane words from Bangla suggestions, instant voice network checks with auto-retry, 3-button nav bar clearance & bottom-bar jump fixes, and web-editor & stability fixes."
         ]
     }
 }
